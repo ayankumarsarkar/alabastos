@@ -37,7 +37,7 @@ unzip Noto_Serif_Bengali.zip -d $FONTS/Noto_Serif_Bengali
 fc-cache -fv
 unset FONTS
 
-CONFIG=$HOME/.config/Alacritty
+CONFIG=$HOME/.config/alacritty
 cp alacritty.toml $CONFIG/alacritty.toml
 
 unset CONFIG
