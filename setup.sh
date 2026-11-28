@@ -2,11 +2,11 @@
 
 setup-xorg-base
 
-apk add --no-cache icewm picom alacritty firefox 
+apk add --no-cache icewm picom alacritty gparted firefox
 
 apk add --no-cache xfe-xfi ristretto flameshot gimp
 
-apk add --no-cache xfe xfe-xfa xfe-xfw lite-xl  zathura zathura-pdf-poppler
+apk add --no-cache xfe xfe-xfa xfe-xfw lite-xl zathura zathura-pdf-poppler
 
 DOWNLOADS=$HOME/Downloads
 mkdir -p $DOWNLOADS
