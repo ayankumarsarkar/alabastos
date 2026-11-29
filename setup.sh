@@ -40,10 +40,14 @@ unzip Noto_Serif_Bengali.zip -d $FONTS/Noto_Serif_Bengali
 fc-cache -fv
 unset FONTS
 
+
 CONFIG=$HOME/.config/alacritty
+mkdir -p $CONFIG
+
 cp alacritty.toml $CONFIG/alacritty.toml
 
 unset CONFIG
+
 
 ICEWM="$HOME/.icewm"
 mkdir -p $ICEWM
