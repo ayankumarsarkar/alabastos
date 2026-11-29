@@ -21,15 +21,18 @@ wget -P $DOWNLOADS https://github.com/ryanoasis/nerd-fonts/releases/download/v3.
 unzip $DOWNLOADS/JetBrainsMono.zip -d $FONTS/JetBrainsMono
 
 # Serif Fonts (Eurocentric)
-wget -P $DOWNLOADS https://software.sil.org/downloads/r/gentium/Gentium-7.000.zip
+wget -P $DOWNLOADS https://github.com/silnrsi/font-gentium/releases/download/v7.000/Gentium-7.000.zip
+
 unzip $DOWNLOADS/Gentium-7.000.zip -d $FONTS/
 
 # Sans-Serif Font (Eurocentric)
-wget -P $DOWNLOADS https://software.sil.org/downloads/r/andika/Andika-7.000.zip
+wget -P $DOWNLOADS https://github.com/silnrsi/font-andika/releases/download/v7.000/Andika-7.000.zip
+
 unzip $DOWNLOADS/Andika-7.000.zip -d $FONTS/
 
 # Sans and Serif fonts for the Bengali language
 unzip Noto_Sans_Bengali.zip -d $FONTS/Noto_Sans_Bengali
+
 unzip Noto_Serif_Bengali.zip -d $FONTS/Noto_Serif_Bengali
 
 #tar -xzf archives/graphoi.tar.gz -C $FONTS
