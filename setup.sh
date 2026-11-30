@@ -16,26 +16,21 @@ mkdir -p $HOME/Pictures
 FONTS="$HOME/.local/share/fonts"
 mkdir -p $FONTS
 
-# Monospace Font
+# Monospace Font + Hundreds and Thousands
 wget -P $DOWNLOADS https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/JetBrainsMono.zip
 unzip $DOWNLOADS/JetBrainsMono.zip -d $FONTS/JetBrainsMono
 
 # Serif Fonts (Eurocentric)
-wget -P $DOWNLOADS https://github.com/silnrsi/font-gentium/releases/download/v7.000/Gentium-7.000.zip
-
-unzip $DOWNLOADS/Gentium-7.000.zip -d $FONTS/
+unzip fonts/Gentium-7.000.zip -d $FONTS/
 
 # Sans-Serif Font (Eurocentric)
-wget -P $DOWNLOADS https://github.com/silnrsi/font-andika/releases/download/v7.000/Andika-7.000.zip
+unzip fonts/Andika-7.000.zip -d $FONTS/
 
-unzip $DOWNLOADS/Andika-7.000.zip -d $FONTS/
+# Sans fonts (Indic)
+unzip fonts/Noto_Sans_Bengali.zip -d $FONTS/Noto_Sans_Bengali
 
-# Sans and Serif fonts for the Bengali language
-unzip Noto_Sans_Bengali.zip -d $FONTS/Noto_Sans_Bengali
-
-unzip Noto_Serif_Bengali.zip -d $FONTS/Noto_Serif_Bengali
-
-#tar -xzf archives/graphoi.tar.gz -C $FONTS
+# Serif fonts (Indic)
+unzip fonts/Noto_Serif_Bengali.zip -d $FONTS/Noto_Serif_Bengali
 
 fc-cache -fv
 unset FONTS
@@ -44,7 +39,7 @@ unset FONTS
 CONFIG=$HOME/.config/alacritty
 mkdir -p $CONFIG
 
-cp alacritty.toml $CONFIG/alacritty.toml
+cp configs/alacritty.toml $CONFIG/alacritty.toml
 
 unset CONFIG
 

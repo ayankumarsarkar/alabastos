@@ -76,6 +76,13 @@ Changes to IceWM themes can be applied from the IceWM theme menu or by restartin
 ├── themes/
 │   ├── cupertino.tar.gz
 │   └── cupertino-dark.tar.gz
+├── fonts/
+│   ├── Andika-7.000.zip
+│   ├── Gentium-7.000.zip
+│   ├── Noto_Sans_Bengali.zip
+│   └── Noto_Serif_Bengali.zip
+├── configs/
+│   └── alacritty.toml
 └── LICENSE
 ```
 
