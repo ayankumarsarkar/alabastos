@@ -30,6 +30,8 @@ fi
 
 lpm plugin install language_zig language_go language_toml lsp lintplus gofmt
 
+cp scripts/init.lua $HOME/.config/lite-xl/init.lua
+
 unset PLUGINS
 
 
