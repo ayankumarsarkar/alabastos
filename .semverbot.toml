@@ -10,9 +10,9 @@ name = "semverbot"
 prefix = "v"
 
 [semver]
-patch = ["fix", "bug"]
-minor = ["feature"]
-major = ["release"]
+patch = ["fix:", "bug:"]
+minor = ["feature:"]
+major = ["release:"]
 
 [modes]
 
